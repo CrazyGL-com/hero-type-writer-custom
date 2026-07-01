@@ -1,0 +1,7 @@
+crazygl-hero[data-crazygl="type-writer-custom"] {
+	crazygl-stage { position: absolute; inset: 0; z-index: 0; }
+	crazygl-content { position: absolute; inset: 0; z-index: 1; display: flex; align-items: center; justify-content: center; padding: clamp(24px,5vw,56px); pointer-events: none; }
+	.crazygl-twc-content { text-align: center; pointer-events: auto; max-width: 92%; }
+	.crazygl-twc-h { display: inline-flex; min-height: 1em; }
+	.crazygl-twc-sub { display: block; color: rgba(232,234,246,0.7); margin-top: 0.8em; font-size: clamp(0.92rem, 1.15vw, 1.08rem); }
+}
